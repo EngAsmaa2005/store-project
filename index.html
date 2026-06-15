@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>My Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🛍️ My Online Store</h1>
+<p>Best Products • Best Prices</p>
+</header>
+
+<div class="container">
+
+<h2>Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="bag.jpg">
+<h3>Bag</h3>
+<p>250 EGP</p>
+<button onclick="addToCart('Bag')">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="shoes.jpg">
+<h3>Shoes</h3>
+<p>400 EGP</p>
+<button onclick="addToCart('Shoes')">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="watch.jpg">
+<h3>Watch</h3>
+<p>600 EGP</p>
+<button onclick="addToCart('Watch')">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="perfume.jpg">
+<h3>Perfume</h3>
+<p>300 EGP</p>
+<button onclick="addToCart('Perfume')">Buy Now</button>
+</div>
+
+</div>
+
+<!-- Cart -->
+<div class="cart">
+
+<h2>🛒 Your Cart</h2>
+
+<ul id="cartList"></ul>
+
+<a class="whatsapp"
+href="https://wa.me/201012816467"
+target="_blank">
+
+Order on WhatsApp 📲
+
+</a>
+
+</div>
+
+</div>
+
+<footer>
+Made By Asmaa 👩‍💻
+</footer>
+
+<script>
+
+function addToCart(item){
+
+let li = document.createElement("li");
+
+li.textContent = item;
+
+document.getElementById("cartList").appendChild(li);
+
+}
+
+</script>
+
+</body>
+
+</html>
